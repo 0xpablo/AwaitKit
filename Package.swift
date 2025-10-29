@@ -1,4 +1,4 @@
-// swift-tools-version:4.2
+// swift-tools-version:5.5
 // The swift-tools-version declares the minimum version of Swift required to build this package.
 /*
  * AwaitKit
@@ -36,7 +36,7 @@ let package = Package(
       targets: ["AwaitKit"]),
   ],
   dependencies: [
-    .package(url: "https://github.com/mxcl/PromiseKit.git", from: "6.10.0")
+    .package(url: "https://github.com/0xpablo/PromiseKit.git", branch: "feat/windows-support")
   ],
   targets: [
     .target(
